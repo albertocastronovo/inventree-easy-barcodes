@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Frontend
+frontend/node_modules/
+*.tsbuildinfo
+
+# Note: easy_barcodes/static/ (the compiled frontend) IS committed,
+# so the plugin can be pip-installed without Node.js.

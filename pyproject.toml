@@ -1,0 +1,38 @@
+# Packaging for the EasyBarcodes InvenTree plugin.
+# Layout follows the InvenTree plugin creator template (https://github.com/inventree/plugin-creator).
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inventree-easy-barcodes"
+description = "Show and edit custom (third-party) barcodes of InvenTree stock items and stock locations"
+dynamic = ["version"]
+authors = [{ name = "albertocastronovo" }]
+readme = "README.md"
+license = "MIT"
+keywords = ["inventree", "plugin", "barcode"]
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Framework :: InvenTree",
+]
+
+[project.entry-points."inventree_plugins"]
+EasyBarcodes = "easy_barcodes.core:EasyBarcodesPlugin"
+
+[tool.setuptools.packages.find]
+where = [""]
+include = ["easy_barcodes*"]
+
+[tool.setuptools.package-data]
+easy_barcodes = ["static/**/*"]
+
+[tool.setuptools.dynamic]
+version = { attr = "easy_barcodes.PLUGIN_VERSION" }
+
+[tool.ruff]
+src = ["easy_barcodes"]

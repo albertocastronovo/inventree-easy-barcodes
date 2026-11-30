@@ -1,0 +1,24 @@
+{
+  "_editBarcode-C0dRP5lJ.js": {
+    "file": "assets/editBarcode-C0dRP5lJ.js",
+    "name": "editBarcode"
+  },
+  "src/BarcodeAction.tsx": {
+    "file": "BarcodeAction-GXJIOMqf.js",
+    "name": "BarcodeAction",
+    "src": "src/BarcodeAction.tsx",
+    "isEntry": true,
+    "imports": [
+      "_editBarcode-C0dRP5lJ.js"
+    ]
+  },
+  "src/BarcodeTablePanel.tsx": {
+    "file": "BarcodeTablePanel-R8JxHefg.js",
+    "name": "BarcodeTablePanel",
+    "src": "src/BarcodeTablePanel.tsx",
+    "isEntry": true,
+    "imports": [
+      "_editBarcode-C0dRP5lJ.js"
+    ]
+  }
+}
